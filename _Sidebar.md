@@ -1,2 +1,2 @@
-Development Policies
-Rock Tips and Tricks
+* Development Policies
+* Rock Tips and Tricks
